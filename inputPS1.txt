@@ -1,0 +1,8 @@
+Food Items: 6
+Maximum Bag Weight: 15
+F1 / 4 / 40
+F2 / 6 / 25
+F3 / 3 / 60
+F4 / 5 / 20
+F5 / 2 / 55
+F6 / 7 / 30

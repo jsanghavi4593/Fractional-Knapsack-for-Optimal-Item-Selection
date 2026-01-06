@@ -1,0 +1,8 @@
+Total Calories: 630
+Food Item selection Ratio:
+F1: 1.0
+F2: 0.0
+F3: 1.0
+F4: 0.0
+F5: 1.0
+F6: 0.86
